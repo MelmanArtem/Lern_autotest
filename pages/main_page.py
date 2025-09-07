@@ -9,10 +9,6 @@ from utilities.logger import Logger
 
 class MainPage(Base):
 
-    def __init__(self, driver):
-        super().__init__(driver)
-        self.driver = driver
-
     #Locators - локаторы элементов, которые находятся на странице Авторизации
     add_to_cart_prod_1 = "//button[@id='add-to-cart-sauce-labs-backpack']"
     add_to_cart_prod_2 = "//button[@id='add-to-cart-sauce-labs-bike-light']"

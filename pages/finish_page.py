@@ -8,10 +8,6 @@ from utilities.logger import Logger
 
 class FinishPage(Base):
 
-    def __init__(self, driver):
-        super().__init__(driver)
-        self.driver = driver
-
     #Locators - локаторы элементов, которые находятся на странице Авторизации
 
     #Getters - методы, которые будут осуществлять поиск элементов, по локаторам, используя определенные условия поиска, и возвращающие результат данного поиска.

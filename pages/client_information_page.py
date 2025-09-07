@@ -8,10 +8,6 @@ from utilities.logger import Logger
 
 class ClientInformationPage(Base):
 
-    def __init__(self, driver):
-        super().__init__(driver)
-        self.driver = driver
-
     #Locators - локаторы элементов, которые находятся на странице Авторизации
     first_name = "//input[@id='first-name']"
     last_name = "//input[@id='last-name']"

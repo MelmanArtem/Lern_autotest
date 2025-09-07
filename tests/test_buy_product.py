@@ -15,57 +15,57 @@ from pages.main_page import MainPage #импорт страницы main_page с
 from pages.payment_page import PaymentPage #импорт страницы payment_page с классом PaymentPage
 
 # @pytest.mark.run(order=3) #Задается очередность выполнения теста
-# @allure.description("Test buy product_1")
-# def test_buy_product_1(set_up, set_group):
-#     options = webdriver.ChromeOptions()
-#     options.add_experimental_option("excludeSwitches", ["enable-logging"])
-#     options.add_experimental_option("detach", True)
-#     driver = webdriver.Chrome(options=options, service=ChromeService(ChromeDriverManager().install()))
-#     print("Start test 1")
-#
-#     login = LoginPage(driver)
-#     login.authorization()
-#
-#     main = MainPage(driver)
-#     main.select_product_1()
-#
-#     cart = CartPage(driver)
-#     cart.product_confirmation()
-#
-#     cip = ClientInformationPage(driver)
-#     cip.input_information()
-#
-#     pay = PaymentPage(driver)
-#     pay.payment()
-#
-#     finish = FinishPage(driver)
-#     finish.finish_screenshot()
-#
-#     print("Finish test 1")
-#     driver.quit()
-#
+@allure.description("Test buy product_1")
+def test_buy_product_1(set_up, set_group):
+    options = webdriver.ChromeOptions()
+    options.add_experimental_option("excludeSwitches", ["enable-logging"])
+    options.add_experimental_option("detach", True)
+    driver = webdriver.Chrome(options=options, service=ChromeService(ChromeDriverManager().install()))
+    print("Start test 1")
+
+    login = LoginPage(driver)
+    login.authorization()
+
+    main = MainPage(driver)
+    main.select_product_1()
+
+    cart = CartPage(driver)
+    cart.product_confirmation()
+
+    cip = ClientInformationPage(driver)
+    cip.input_information()
+
+    pay = PaymentPage(driver)
+    pay.payment()
+
+    finish = FinishPage(driver)
+    finish.finish_screenshot()
+
+    print("Finish test 1")
+    driver.quit()
+
 # @pytest.mark.run(order=1) #Задается очередность выполнения теста
-# def test_buy_product_2(set_up, set_group):
-#     options = webdriver.ChromeOptions()
-#     options.add_experimental_option("excludeSwitches", ["enable-logging"])
-#     options.add_experimental_option("detach", True)
-#     driver = webdriver.Chrome(options=options, service=ChromeService(ChromeDriverManager().install()))
-#     print("Start test 2")
-#
-#     login = LoginPage(driver)
-#     login.authorization()
-#
-#     finish = FinishPage(driver)
-#     finish.finish_screenshot()
-#
-#     main = MainPage(driver)
-#     main.select_product_2()
-#
-#     cart = CartPage(driver)
-#     cart.product_confirmation()
-#
-#     print("Finish test 2")
-#     driver.quit()
+def test_buy_product_2(set_up, set_group):
+    options = webdriver.ChromeOptions()
+    options.add_experimental_option("excludeSwitches", ["enable-logging"])
+    options.add_experimental_option("detach", True)
+    driver = webdriver.Chrome(options=options, service=ChromeService(ChromeDriverManager().install()))
+    print("Start test 2")
+
+    login = LoginPage(driver)
+    login.authorization()
+
+    finish = FinishPage(driver)
+    finish.finish_screenshot()
+
+    main = MainPage(driver)
+    main.select_product_2()
+
+    cart = CartPage(driver)
+    cart.product_confirmation()
+
+    print("Finish test 2")
+    driver.quit()
 
 # @pytest.mark.run(order=2) #Задается очередность выполнения теста
 @allure.description("Test buy product 3")

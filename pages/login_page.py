@@ -11,10 +11,6 @@ class LoginPage(Base):
 
     url = 'https://www.saucedemo.com/'
 
-    def __init__(self, driver):
-        super().__init__(driver)
-        self.driver = driver
-
     #Locators - локаторы элементов, которые находятся на странице Авторизации
     user_name = "//input[@id='user-name']"
     password = "//input[@id='password']"

@@ -9,10 +9,6 @@ from utilities.logger import Logger
 
 class CartPage(Base):
 
-    def __init__(self, driver):
-        super().__init__(driver)
-        self.driver = driver
-
     #Locators - локаторы элементов, которые находятся на странице корзины
     checkout_button = "//button[@id='checkout']"
 
