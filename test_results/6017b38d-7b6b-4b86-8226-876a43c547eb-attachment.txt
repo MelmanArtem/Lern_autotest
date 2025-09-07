@@ -1,0 +1,14 @@
+Enter system
+Start test
+Start test 3
+Текущий адрес страницы: https://www.saucedemo.com/
+Ввод логина
+Ввод пароля
+Клик по кнопке 'Логин'
+Текущий адрес страницы: https://www.saucedemo.com/inventory.html
+Ключевое слово/фраза совпадает
+Выбор продукта №1
+Клик по корзине
+Текущий адрес страницы: https://www.saucedemo.com/inventory.html
+Finish test
+Exit system

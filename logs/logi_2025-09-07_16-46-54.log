@@ -1,0 +1,50 @@
+
+-----
+Test: test_buy_product.py::test_buy_product_1 (call)
+Start time: 2025-09-07 16:46:56.610271
+Start name method: authorization
+
+End time: 2025-09-07 16:46:57.325266
+End name method: authorization
+URL: https://www.saucedemo.com/inventory.html
+
+-----
+
+-----
+Test: test_buy_product.py::test_buy_product_1 (call)
+Start time: 2025-09-07 16:46:57.325602
+Start name method: select_product_1
+
+End time: 2025-09-07 16:46:57.425114
+End name method: select_product_1
+URL: https://www.saucedemo.com/cart.html
+
+-----
+
+-----
+Test: test_buy_product.py::test_buy_product_1 (call)
+Start time: 2025-09-07 16:46:57.425430
+Start name method: product_confirmation
+
+End time: 2025-09-07 16:46:57.474146
+End name method: product_confirmation
+URL: https://www.saucedemo.com/checkout-step-one.html
+
+-----
+
+-----
+Test: test_buy_product.py::test_buy_product_1 (call)
+Start time: 2025-09-07 16:46:57.474472
+Start name method: input_information
+
+End time: 2025-09-07 16:46:57.673395
+End name method: input_information
+URL: https://www.saucedemo.com/checkout-step-one.html
+
+-----
+
+-----
+Test: test_buy_product.py::test_buy_product_1 (call)
+Start time: 2025-09-07 16:46:57.673705
+Start name method: payment
+
